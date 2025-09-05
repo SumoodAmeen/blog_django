@@ -57,6 +57,7 @@ MIDDLEWARE = [
 
 CORS_ALLOWED_ORIGINS = [
     "https://imsar.shop",
+    "https://www.imsar.shop",
 ]
 CORS_ALLOW_CREDENTIALS = True
 
