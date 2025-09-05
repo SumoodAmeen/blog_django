@@ -1,0 +1,5 @@
+- The app will be launched on its homepage there you can see the blogs posted by the user
+- you can't able to create posts unless you have logged in
+- click on the login there you can login or register
+- after login to create a post go to "MyBlogs" and click on "create blog"
+- through "Myblogs" you can update or delete your blogs
