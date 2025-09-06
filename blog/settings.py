@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-=+rv!4c5z4h9=nh8il^djzy40e69e_-oa$_2wk=0bl*d1^1rg=
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['imsar.shop', 'www.imsar.shop', 'api.imsar.shop', '51.20.199.41']
+ALLOWED_HOSTS = ['imsar.shop', 'www.imsar.shop', 'api.imsar.shop', '51.20.199.41', '127.0.0.1', 'localhost' ]
 
 
 # Application definition
@@ -79,7 +79,6 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'blog.wsgi.application'
-CORS_ORIGIN_ALLOW_ALL = True
 
 
 # Database
